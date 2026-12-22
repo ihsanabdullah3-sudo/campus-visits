@@ -1,0 +1,34 @@
+@font-face { font-family: "Bricolage"; src: url("./fonts/bricolage-latin.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Instrument"; src: url("./fonts/instrument-sans.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+
+:root {
+  --pine: #0f3d3a;
+  --pine-deep: #0a2c2a;
+  --ink: #12211f;
+  --muted: #4b5f5b;
+  --line: #cfdad6;
+  --tint: #edf3f0;
+  --gold: #ffc83d;
+  --rust: #a5341a;
+  --display: "Bricolage", system-ui, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  font: 400 1rem/1.5 "Instrument", system-ui, sans-serif;
+  accent-color: var(--pine);
+  scrollbar-color: var(--pine) var(--tint);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ul, dl, dd, fieldset { margin: 0; padding: 0; }
+ul { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.12; text-wrap: balance; }
+p { text-wrap: pretty; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+button:disabled { cursor: default; }
+::selection { background: var(--gold); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--pine); outline-offset: 3px; }
+[tabindex="-1"]:focus { outline: none; }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
